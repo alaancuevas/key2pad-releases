@@ -1,3 +1,5 @@
+> Las versiones 2.0.0 y posteriores están documentadas en el [repositorio nuevo](https://github.com/alaancuevas/Key2Pad/blob/main/CHANGELOG.md).
+
 # Historial de Cambios (Changelog)
 
 Todos los cambios notables en Key2Pad serán documentados aquí.
